@@ -1,0 +1,4 @@
+Model_A,Model_B,Delta_AP_Mean,Delta_AP_CI95_Low,Delta_AP_CI95_High,Paired_Bootstrap_p,Delta_ROC_Mean,McNemar_A_Right_B_Wrong,McNemar_A_Wrong_B_Right,McNemar_Chi2_CC,McNemar_Exact_p
+MLP_Numpy_FE,Logistic_GD_FE,0.01833,0.00075,0.0398,0.04,0.00233,1,0,0.0,1.0
+MLP_Numpy_FE,MLP_Numpy_Base,0.01575,-0.00648,0.04512,0.184,0.0134,10,2,4.0833,0.0386
+Logistic_GD_FE,Pocket_Perceptron,0.01165,-0.00459,0.03072,0.212,0.01028,4,1,0.8,0.375

@@ -1,0 +1,4 @@
+Family,N_Selected,Val_AP_LogReg,Selected_Features
+Filter_Fisher_CorrPruned,18,0.61597,"V14, V4, V12, V11, Mahal_V_dist, V10, V16, V17, V3, V9, V18, V2, V7, V1, V6, V5, V19, tx_density_60s"
+Wrapper_SFS_Validation,10,0.73859,"V12, V11, V7, V19, V5, V20, V18, V16, V2, V3"
+Embedded_L1_ISTA,21,0.46878,"V14, V4, V12, Mahal_V_dist, V10, V11, V3, V13, V9, V16, V8, V2, V24, V20, V19, V23, V7, V1, is_night, V27, V21"

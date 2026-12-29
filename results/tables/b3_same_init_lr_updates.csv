@@ -1,0 +1,5 @@
+Variant,Optimizer_Code,Same_Init,Same_LR_Eta,Total_Updates,Target_Loss,Updates_To_Target,Init_Loss,Final_Loss,Final_Grad_Norm,Runtime_s,Val_AP,Val_ROC_AUC
+GD thường (Batch),batch_gd,True,0.08,120,0.26,75,0.72679,0.20933,0.095127,0.0752,0.57874,0.97522
+Momentum (γ=0.9),batch_momentum,True,0.08,120,0.26,12,0.72679,0.12784,0.005621,0.0738,0.62476,0.97486
+Nesterov NAG (γ=0.9),batch_nag,True,0.08,120,0.26,13,0.72679,0.1281,0.00602,0.0734,0.62505,0.97499
+"Adam (β1=0.9, β2=0.999)",batch_adam,True,0.08,120,0.26,21,0.72679,0.12856,0.010263,0.0741,0.71417,0.97687

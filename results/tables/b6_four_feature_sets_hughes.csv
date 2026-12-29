@@ -1,0 +1,9 @@
+Model_Family,Feature_Set,Dim_d,Val_AP_Mean,Val_AP_Std,Test_AP_Mean,Test_AP_Std
+Logistic_B3,(i) Đặc trưng gốc (d=30),30,0.75359,0.00155,0.74787,0.00941
+MLP_B5,(i) Đặc trưng gốc (d=30),30,0.75644,0.02625,0.80931,0.01478
+Logistic_B3,(ii) Gốc + Miền (d=36),36,0.77604,0.0027,0.77392,0.00823
+MLP_B5,(ii) Gốc + Miền (d=36),36,0.75889,0.03321,0.80745,0.01082
+Logistic_B3,(iii) PCA (k=28),28,0.3721,0.00905,0.63113,0.01315
+MLP_B5,(iii) PCA (k=28),28,0.77215,0.0056,0.80286,0.00454
+Logistic_B3,(iv) Chọn đặc trưng (k=10),10,0.71097,0.05054,0.69787,0.03731
+MLP_B5,(iv) Chọn đặc trưng (k=10),10,0.67803,0.03017,0.70455,0.02925

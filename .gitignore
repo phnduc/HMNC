@@ -1,0 +1,9 @@
+# Dataset (re-downloadable via data/download_data.py)
+data/creditcard.csv
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store

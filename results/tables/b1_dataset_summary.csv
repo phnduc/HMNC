@@ -1,0 +1,5 @@
+Split,N_Samples,Share_Pct,N_Legit,N_Fraud,Fraud_Pct,Imbalance_Ratio_1_to,Time_Start_h,Time_End_h,Amount_Legit_Mean,Amount_Legit_Median,Amount_Fraud_Mean,Amount_Fraud_Median,Amount_Max,Exact_Dup_Removed,CrossSplit_Dup_Removed,Missing_Values
+Train (0–60%),170235,60.49,169893,342,0.2009,496.8,0.0,33.44,87.4,21.95,112.96,11.39,19656.53,1081,2281,0
+Validation (60–80%),56184,19.96,56127,57,0.1015,984.7,33.44,40.34,102.12,28.94,214.58,39.45,8360.0,1081,2281,0
+Test (80–100%),55026,19.55,54952,74,0.1345,742.6,40.34,48.0,80.79,19.89,104.43,4.79,25691.16,1081,2281,0
+Tổng hợp (Clean),281445,100.0,280972,473,0.1681,594.0,0.0,48.0,89.05,22.6,123.87,9.82,25691.16,1081,2281,0
